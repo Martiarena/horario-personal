@@ -91,30 +91,37 @@
 
 					// BLOQUE DE TAREAS FIJAS
 					if (dia >= 1 && dia <= 5) { // Lunes a Viernes
-						texto += "x Escribir para redes: 40 min\n";
-						if (dia !== 2 && dia !== 4) {
+						if (dia === 2) {
+							texto += "x Hora Libre\n";
 							texto += "x Game Dev\n";
-							if (dia === 5) {
-								texto += "x Game Dev (Alterno)\n";
-							}else{
-								texto += "x Game Dev\n";
-							}
+							texto += "x Game Dev\n";
+							texto += "x Game Dev\n";
+							texto += "x Game Dev\n";
+							texto += "x Game Dev\n";
 						}
-						texto += "Trabajo [8 horas] (Inglés 15 min)\n";
-						if (dia === 2 || dia === 4) {
-							texto += "Trabajo [1 hora]\n";
+						if (dia === 3) {
+							texto += "Trabajo [3 horas] \n";
+							texto += "Trabajo [9 horas] (Inglés 30 min)\n";
+						}else if(dia !==2){
+							texto += "Trabajo [3 horas] \n";
+							texto += "Trabajo [9 horas] (Inglés 15 min)\n";
 						}
 					}
 
 					if (dia === 6) { // Sábado
-						texto += "x Escribir para redes: 40 min\n";
-						texto += "Trabajo [6 horas]\n";
 						texto += "x Hora Libre\n";
+						texto += "x Game Dev (Alterno)\n";
+						texto += "x Escribir para redes: 60 min\n";
+						texto += "x Escribir para redes: 60 min\n";
+						texto += "x Escribir para redes: 60 min\n";
+						texto += "x Escribir para redes: 60 min\n";
 					}
 
 					if (dia === 0) { // Domingo
-						texto += "x Escribir para redes: 40 min\n";
-						texto += "x Kasumi Cuidados\n";
+						texto += "x Game Dev\n";
+						texto += "x Game Dev\n";
+						texto += "x Game Dev\n";
+						texto += "x Game Dev\n";
 					}
 				}
 
